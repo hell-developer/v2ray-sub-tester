@@ -1,0 +1,5 @@
+vmess://eyJ2IjogIjIiLCAicHMiOiAiRXhhbXBsZSBWTWVzcyAoZmFrZSkiLCAiYWRkIjogInZtZXNzLmV4YW1wbGUuY29tIiwgInBvcnQiOiAiNDQzIiwgImlkIjogIjExMTExMTExLTIyMjItNDMzMy04NDQ0LTU1NTU1NTU1NTU1NSIsICJhaWQiOiAiMCIsICJuZXQiOiAidGNwIiwgInR5cGUiOiAibm9uZSIsICJ0bHMiOiAidGxzIn0=
+vless://11111111-2222-4333-8444-555555555555@vless.example.com:8443?encryption=none&security=tls&type=tcp#Example%20VLESS%20(fake)
+trojan://example-password@trojan.example.com:443?security=tls#Example%20Trojan%20(fake)
+ss://YWVzLTI1Ni1nY206ZXhhbXBsZS1wYXNzd29yZA@ss.example.com:8388#Example%20SS%20(fake)
+ss://YWVzLTI1Ni1nY206ZXhhbXBsZS1wYXNzd29yZEBsZWdhY3kuZXhhbXBsZS5jb206ODM4OQ==#Example%20Legacy%20SS%20(fake)
