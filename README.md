@@ -135,4 +135,4 @@ MIT — see [LICENSE](LICENSE).
 
 ## Author
 
-**Amir Mohammad Fathi** — [GitHub](https://github.com/Amirmohamadfathi) · [Telegram](https://t.me/amiir_fathi)
+**AF Developer** — [GitHub](https://github.com/hell-developer) · [Telegram](https://t.me/postkandi_vpn)
